@@ -18,7 +18,7 @@ Una vez aparezca el mensaje `Configuración lista`, ejecuta las demás celdas en
 
 Ejercicios de macroeconomía y finanzas para aplicar los conceptos del curso.
 
-[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mayala-afi/afi-mf-econometria-26/blob/main/Afi_2026_Ejercicios_puntuales.ipynb)
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mayala-afi/mf-26-econometria/blob/main/Afi_2026_Ejercicios_puntuales.ipynb)
 
 Datos necesarios: [GDPC1.xlsx](./GDPC1.xlsx?raw=true), [CPIAUCSL.xlsx](./CPIAUCSL.xlsx?raw=true) y [FEDFUNDS.xlsx](./FEDFUNDS.xlsx?raw=true).
 
@@ -26,6 +26,6 @@ Datos necesarios: [GDPC1.xlsx](./GDPC1.xlsx?raw=true), [CPIAUCSL.xlsx](./CPIAUCS
 
 Aplicación de los métodos del curso a la modelización de la tasa de ahorro de los hogares en España.
 
-[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mayala-afi/afi-mf-econometria-26/blob/main/Afi_2026_Caso_ahorro_Espana.ipynb)
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mayala-afi/mf-26-econometria/blob/main/Afi_2026_Caso_ahorro_Espana.ipynb)
 
 Datos necesarios: [datos_caso_ahorro_es.xlsx](./datos_caso_ahorro_es.xlsx?raw=true).
